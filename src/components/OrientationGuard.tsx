@@ -12,7 +12,7 @@ export default function OrientationGuard({
 
   useEffect(() => {
     const checkOrientation = () => {
-      // Detects if we're in portrait mode
+      
       const portrait =
         window.innerHeight > window.innerWidth && window.innerWidth < 1024;
       setIsPortrait(portrait);

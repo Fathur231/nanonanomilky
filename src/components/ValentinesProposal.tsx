@@ -11,42 +11,42 @@ const playfairDisplay = Playfair_Display({
 
 // 36 images
 const images = [
-  "/game-photos/1.avif",
-  "/game-photos/2.avif",
-  "/game-photos/3.avif",
-  "/game-photos/4.avif",
-  "/game-photos/5.avif",
-  "/game-photos/6.avif",
-  "/game-photos/7.avif",
-  "/game-photos/8.avif",
-  "/game-photos/9.avif",
-  "/game-photos/10.avif",
-  "/game-photos/11.avif",
-  "/game-photos/12.avif",
-  "/game-photos/13.avif",
-  "/game-photos/14.avif",
-  "/game-photos/15.avif",
-  "/game-photos/16.avif",
-  "/game-photos/17.avif",
-  "/game-photos/18.avif",
-  "/game-photos/19.avif",
-  "/game-photos/20.avif",
-  "/game-photos/21.avif",
-  "/game-photos/22.avif",
-  "/game-photos/23.avif",
-  "/game-photos/24.avif",
-  "/game-photos/25.avif",
-  "/game-photos/26.avif",
-  "/game-photos/27.avif",
-  "/game-photos/28.avif",
-  "/game-photos/29.avif",
-  "/game-photos/30.avif",
-  "/game-photos/31.avif",
-  "/game-photos/32.avif",
-  "/game-photos/33.avif",
-  "/game-photos/34.avif",
-  "/game-photos/35.avif",
-  "/game-photos/36.avif",
+   "/game-photos/1m.avif",
+  "/game-photos/2m.avif",
+  "/game-photos/3m.avif",
+  "/game-photos/4m.avif",
+  "/game-photos/5m.avif",
+  "/game-photos/6m.avif",
+  "/game-photos/7m.avif",
+  "/game-photos/8m.avif",
+  "/game-photos/9m.avif",
+  "/game-photos/10m.avif",
+  "/game-photos/11m.avif",
+  "/game-photos/12m.avif",
+  "/game-photos/13m.avif",
+  "/game-photos/14m.avif",
+  "/game-photos/15m.avif",
+  "/game-photos/16m.avif",
+  "/game-photos/17m.avif",
+  "/game-photos/18m.avif",
+  "/game-photos/19m.avif",
+  "/game-photos/20m.avif",
+  "/game-photos/21m.avif",
+  "/game-photos/22m.avif",
+  "/game-photos/23m.avif",
+  "/game-photos/24m.avif",
+  "/game-photos/25m.avif",
+  "/game-photos/26m.avif",
+  "/game-photos/27m.avif",
+  "/game-photos/28m.avif",
+  "/game-photos/29m.avif",
+  "/game-photos/30m.avif",
+  "/game-photos/31m.avif",
+  "/game-photos/32m.avif",
+  "/game-photos/33m.avif",
+  "/game-photos/34m.avif",
+  "/game-photos/35m.avif",
+  "/game-photos/36m.avif",
 ];
 
 export default function ValentinesProposal() {
@@ -65,7 +65,6 @@ export default function ValentinesProposal() {
 
   useEffect(() => {
     if (step < 2) {
-      // Change step after 5 seconds
       const timer = setTimeout(() => {
         setStep((prevStep) => prevStep + 1);
       }, 5000);
@@ -91,7 +90,7 @@ export default function ValentinesProposal() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           >
-            Congratulations! You have completed the game.
+            YATTTAAAA!!, Selamat ciinnntaku. Kukira wes nyerah.
           </motion.h2>
         )}
         {step === 1 && (
@@ -103,7 +102,7 @@ export default function ValentinesProposal() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           >
-            I have a surprise for you!
+            Maw lanjut kah?, tapi sebelum e. love you ciinnntaku
           </motion.h2>
         )}
         {step === 2 && (
@@ -115,7 +114,7 @@ export default function ValentinesProposal() {
             exit={{ opacity: 0 }}
             className="flex flex-col items-center"
           >
-            {/* Image Grid Background */}
+            {/* Grid Gambar Background */}
             <div className="absolute inset-0 grid grid-cols-6 opacity-10">
               {images.slice(0, 36).map((src, index) => (
                 <div key={index} className="relative h-full">
@@ -132,7 +131,7 @@ export default function ValentinesProposal() {
             <h2
               className={`text-5xl font-semibold mb-8 ${playfairDisplay.className}`}
             >
-              Will you be my Valentine?
+              Will you be my Valentine?, Milllaaa?
             </h2>
             <Image
               src="/sad_hamster.png"
@@ -175,8 +174,10 @@ export default function ValentinesProposal() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           >
-            Thank you for accepting, I love you! 💕
-            <p className="text-sm mt-4">For more information, write me!!! 💌</p>
+            YYYEEEEEIIIII, I love you! 💕
+            <p className="text-sm mt-4">"Kau seperti anak kecil yang penuh keberanian, masuk ke dalam ruang hatiku</p>
+            <p className="text-sm mt-4">tanpa ragu, lalu dengan manis kau mengklaimnya sebagai milikmu. Dan aku, </p>
+            <p className="text-sm mt-4">dengan sepenuh cinta, mengizinkanmu tinggal di sana selamanya."</p>
             <Image
               src="/hamster_jumping.gif"
               alt="Hamster Feliz"

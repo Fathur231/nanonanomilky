@@ -4,29 +4,29 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { useState, useEffect } from "react";
 
-// 18 images
+
 const images = [
-  "/game-photos/1.avif",
-  "/game-photos/2.avif",
-  "/game-photos/3.avif",
-  "/game-photos/4.avif",
-  "/game-photos/5.avif",
-  "/game-photos/6.avif",
-  "/game-photos/7.avif",
-  "/game-photos/8.avif",
-  "/game-photos/9.avif",
-  "/game-photos/10.avif",
-  "/game-photos/11.avif",
-  "/game-photos/12.avif",
-  "/game-photos/13.avif",
-  "/game-photos/14.avif",
-  "/game-photos/15.avif",
-  "/game-photos/16.avif",
-  "/game-photos/17.avif",
-  "/game-photos/18.avif",
+ "/game-photos/1m.avif",
+  "/game-photos/2m.avif",
+  "/game-photos/3m.avif",
+  "/game-photos/4m.avif",
+  "/game-photos/5m.avif",
+  "/game-photos/6m.avif",
+  "/game-photos/7m.avif",
+  "/game-photos/8m.avif",
+  "/game-photos/9m.avif",
+  "/game-photos/10m.avif",
+  "/game-photos/11m.avif",
+  "/game-photos/12m.avif",
+  "/game-photos/13m.avif",
+  "/game-photos/14m.avif",
+  "/game-photos/15m.avif",
+  "/game-photos/16m.avif",
+  "/game-photos/17m.avif",
+  "/game-photos/18m.avif",
 ];
 
-// Create 18 pairs of images (36 images in total)
+
 const imagePairs = images.flatMap((image) => [image, image]);
 
 const shuffleArray = (array: string[]) => {
@@ -70,10 +70,10 @@ export default function PhotoPairGame({
         setMatched((prev) => [...prev, firstIndex, index]);
         setSelected([]);
       } else {
-        await new Promise((resolve) => setTimeout(resolve, 1000)); // Wait 1 second
+        await new Promise((resolve) => setTimeout(resolve, 1000));
 
         setIncorrect([firstIndex, index]);
-        setTimeout(() => setIncorrect([]), 1000); // Clear incorrect after 1 second
+        setTimeout(() => setIncorrect([]), 1000); 
         setTimeout(() => setSelected([]), 1000);
       }
     } else {
@@ -81,7 +81,7 @@ export default function PhotoPairGame({
     }
   };
 
-  // Check if game is won
+  
   useEffect(() => {
     if (matched.length === imagePairs.length) {
       handleShowProposal();
@@ -90,7 +90,7 @@ export default function PhotoPairGame({
 
   return (
     <div className="grid grid-cols-9 gap-1 lg:gap-2 max-w-[95vw] mx-auto place-items-center">
-      {/* Image preload */}
+      {/* Mengulang Gambar */}
       <div className="hidden">
         {images.map((image, i) => (
           <Image
@@ -111,9 +111,9 @@ export default function PhotoPairGame({
             className="w-[11vh] h-[11vh] lg:w-20 lg:h-20 relative cursor-pointer"
             whileHover={{ scale: 1.1 }}
             onClick={() => handleClick(index)}
-            style={{ perspective: "1000px" }} // Add perspective for 3D effect
+            style={{ perspective: "1000px" }} 
           >
-            {/* Back of the card */}
+            {/* Kartu Belakang */}
             {!selected.includes(index) && !matched.includes(index) && (
               <motion.div
                 className="w-full h-full bg-gray-300 rounded-sm lg:rounded-md absolute z-10"
@@ -129,7 +129,7 @@ export default function PhotoPairGame({
               />
             )}
 
-            {/* Front of the card (image) */}
+            {/* Kartu Depan */}
             {(selected.includes(index) || matched.includes(index)) && (
               <motion.div
                 className="w-full h-full absolute"
@@ -147,7 +147,7 @@ export default function PhotoPairGame({
               </motion.div>
             )}
 
-            {/* Incorrect animation */}
+            {/* Animasi Waktu Salah  */}
             {incorrect.includes(index) && (
               <motion.div
                 className="absolute inset-0"

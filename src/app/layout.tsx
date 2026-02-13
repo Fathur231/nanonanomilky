@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Valentines: A Romantic Card Game with a Surprise Proposal",
+  title: "Only for Millaa-ku",
   description:
-    "Play a unique Valentine's card game. Complete the collection to reveal a romantic proposal!",
+    "Membagikan link ini tanpa izin akan dipidana!!!",
   keywords: [
     "Valentine's card game",
     "romantic proposal game",

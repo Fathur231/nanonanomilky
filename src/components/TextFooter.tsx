@@ -9,14 +9,14 @@ const playfairDisplay = Playfair_Display({
 export default function TextFooter() {
   return (
     <>
-      {/* Left Text */}
+      {/* Teks Kiri */}
       <h1
         className={`absolute left-10 bottom-5 transform -translate-y-1/2 text-white text-4xl lg:text-5xl font-bold leading-tight ${playfairDisplay.className}`}
       >
         <span className="text-gray-400">Match</span> <br /> the photo pairs
       </h1>
 
-      {/* Right Text */}
+      {/* Teks Kanan */}
       <h1
         className={`absolute right-10 bottom-5 transform -translate-y-1/2 text-white text-4xl lg:text-5xl font-bold leading-tight text-right ${playfairDisplay.className}`}
       >
@@ -26,7 +26,7 @@ export default function TextFooter() {
       {/* Copyright */}
       <p className="absolute bottom-5 right-5 text-white text-sm opacity-15 hover:opacity-50">
         © {new Date().getFullYear()}{" "}
-        <Link href="https://visibait.com">visibait.com</Link>
+        <Link href="https://drive.google.com/file/d/1U44VwMtXuyCwlbWT1lFx0D7m9IBdpF9L/view?usp=sharing">fathur.memo</Link>
       </p>
     </>
   );
